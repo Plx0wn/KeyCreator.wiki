@@ -10,3 +10,5 @@ Available options:
 - If created password contain specials characters. (list: "{", "}", "[", "]", "@", "?", "!", "/", "&", "~")
 
 It's fully random!
+
+### Get it now here: https://github.com/Plx0wn/KeyCreator/releases
